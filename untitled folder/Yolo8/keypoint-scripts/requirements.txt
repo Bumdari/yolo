@@ -1,0 +1,8 @@
+pyyaml
+pandas
+ultralytics
+torch
+pillow
+boto3
+openpyxl
+#sagemaker
